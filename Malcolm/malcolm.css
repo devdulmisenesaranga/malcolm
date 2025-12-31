@@ -1,0 +1,153 @@
+/*About Page*/
+/* Style the welcome message */
+h1 {
+    text-align: center;
+    color: #333333;
+    font-size: 24px;
+}
+
+/* Style the paragraph */
+p {
+    text-align: center;
+    color: #666;
+    margin-bottom: 20px;
+}
+
+/* Style the button */
+.btn {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    text-decoration: none;
+    border: none;
+    border-radius: 5px;
+}
+
+.btn:hover {
+    background-color: #555;
+}
+
+/* Global styles */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f9fa;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+/* Header */
+header {
+    background-color: #343a40;
+    color: #ffffff;
+    padding: 20px 0;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+/*Gallery
+/* styles.css */
+
+/* Style for the container */
+.container {
+    padding: 20px;
+}
+
+/* Style for the image grid */
+.row {
+    margin-top: 20px;
+}
+
+/* Style for individual image */
+.col-md-3 {
+    padding: 0 10px;
+}
+
+.img-fluid {
+    width: 200%;
+    height: auto;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+/* hero section */
+.hero-bg{
+    width: 100%;
+    height: 90vh;
+    background-color: black
+}
+
+.heroSlider.swiper {
+    width: 400px;
+    height: 300px;
+    padding: 50px;
+  }
+
+.heroSlider.swiper-slide {
+    background-position: center;
+    background-size: cover;
+    width: 400px;
+    height: 300px;
+  }
+
+  .heroSlider.swiper-slide img {
+    display: block;
+    width: 100%;
+    height: 240px;
+  }
+
+  /* about us section */
+  .abt-img{
+    width: 400px;
+  }
+
+
+.abt-content{
+    text-align: justify;
+}
+
+.abt-btn{
+    outline: none;
+    border: none;
+    background-color: black;
+}
+
+
+/* gallery section */
+.gallerySlider.swiper {
+    width: 100%;
+    height: 100%;
+  }
+
+  .gallerySlider.swiper-slide {
+    text-align: center;
+    font-size: 18px;
+    background: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .gallerySlider.swiper-slide img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .gallerySlider.swiper-slide img:hover{
+    transform: scale(1.1);
+  }
+  
